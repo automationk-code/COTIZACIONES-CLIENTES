@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gracias por tu solicitud</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+    .container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: inline-block;
+    }
+    h1 {
+      color: #2a9d8f;
+    }
+    a {
+      color: #e76f51;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .note {
+      margin-top: 30px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>¡Gracias, {{nombre}}!</h1>
+    <p>Tu cotización está lista:</p>
+    <p><a href="{{pdf_link}}" target="_blank">📎 Ver cotización en PDF</a></p>
+    <div class="note">
+      <p>📌 Una vez revisada la cotización del servicio solicitado, haz clic en el siguiente enlace para ir a WhatsApp, donde se te darán las instrucciones de pago y el enlace para agendar tu cita.</p>
+      <p><a href="https://wa.me/5219212082809" target="_blank">Ir a WhatsApp</a></p>
+      <p>¡Gracias por tu confianza!</p>
+    </div>
+  </div>
+</body>
+</html>
